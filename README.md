@@ -1,0 +1,1 @@
+at the first in login and register function it has sql connection because of the users data but at the end when in exit function it has no additional data of the user to update his info about balance in sql should i just pass on id of the user in all the function or is there any other way
